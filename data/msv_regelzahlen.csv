@@ -1,0 +1,231 @@
+regel;feld;zahl;quelle;herkunft
+R1;regel;0,55;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;regel;0,6;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;regel;0;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;regel;0,5;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;regel;0,65;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;regel;1;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;1000;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;0;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;0,5;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;0,55;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;12;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;983;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;5;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;0,6;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;344;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;149;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;507;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;0,65;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;3000;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;0,0178;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;0,0042;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;4,3;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;14;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;15;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;3;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;1;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;band;0,7;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;19;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;3;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;61;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;1;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;100;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;31;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;50;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;2;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;0;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R1;voraussetzung;0,5;R1: Stück 1 der Reihe (Hüllkurven nach Wind und Start);Regelvorlage
+R2;regel;1;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;regel;4;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;regel;2;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;regel;8;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;regel;0,5;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;0,01;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;64;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;0,1;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;16;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;0,4;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;4;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;1,0;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;1;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;23;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;12;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;45;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;52;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;2;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;44;R2: Stück 2 der Reihe (Tal, Start, γ) | data/msv_naeherung_G1_V0.json, Fenster M_10, Tabelle: Gewinn gegen Monte Carlo 44,3 %;eigene Daten
+R2;band;0,99;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;0,9;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;0,7;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;band;0,5;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;voraussetzung;1;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;voraussetzung;19;R2: Stück 2 der Reihe (Tal, Start, γ) | Pfad N = 19 steht in der Vorlage der Regel R1;andere Stelle der Vorlage
+R2;voraussetzung;0,5;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;voraussetzung;0;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;voraussetzung;200;R2: Stück 2 der Reihe (Tal, Start, γ) | Stück 2 der Reihe: 200 Läufe, abgestimmt auf Zufalls-Seed 1101, gemessen auf 2202;Messdatei der Reihe
+R2;voraussetzung;2;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;voraussetzung;100;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;voraussetzung;3;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;mass;0;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;mass;4;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R2;mass;8;R2: Stück 2 der Reihe (Tal, Start, γ);Regelvorlage
+R3;regel;10;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;regel;3,9;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;regel;6,7;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;regel;100;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;regel;1,2;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;regel;1,7;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert) | Stück 3 der Reihe: γ = 0,9, M = 100, 1,5 bis 1,7 %;Messdatei der Reihe
+R3;band;10;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;3,9;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;6,7;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;0,9;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;6,0;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;0,95;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;1;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;4,5;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;100;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;1,2;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;1,7;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert) | Stück 3 der Reihe: γ = 0,9, M = 100, 1,5 bis 1,7 %;Messdatei der Reihe
+R3;band;0,0201;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;0,0185;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;1,4e-15;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;0,03;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;4;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;0;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;2,519;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;1,000;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;3,272;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;band;1,038;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert) | data/msv_fixpunkt.json, Gruppe 4, gleiches Gewicht, Monte Carlo;eigene Daten
+R3;voraussetzung;0;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;mass;1;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;mass;3,272;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R3;mass;4;R3: Stück 3 der Reihe (Offline- und Online-Vergleich, Grenzwert);Regelvorlage
+R4;regel;0,8;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;regel;0;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;regel;0,2;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;regel;0,35;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;regel;0,12;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;regel;0,74;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;regel;80;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;regel;94;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,222;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,281;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,1;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,350;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;11;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,205;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,257;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;10;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,5;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,223;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,212;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,8;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;0,9;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;1;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;1,134;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;20;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;1,028;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;1,163;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;2,35;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;band;2,45;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;voraussetzung;95;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;voraussetzung;0;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;voraussetzung;120;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;voraussetzung;9;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve) | Stück 4 der Reihe, Zensurzählung: 7 nur SARSA(0) plus 2 beide = 9 von 120;Messdatei der Reihe
+R4;voraussetzung;7;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;voraussetzung;2;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve) | Stück 4 der Reihe, Zensurzählung: SARSA(0,8) zensiert in 2 (beide);Messdatei der Reihe
+R4;voraussetzung;0,8;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;voraussetzung;11;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R4;voraussetzung;5043;R4: Stück 4 der Reihe (Verzögerung, Dyna-Q, λ-Kurve);Regelvorlage
+R5;regel;36;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;8000;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;25;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;3;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;1;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;0,99;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;0,41;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;11;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;14;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;regel;0,50;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;8000;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;11;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;14;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;0,41;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;0;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;10;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;0,50;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;500;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;12;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;24;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;7;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;0,1;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;band;22;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;14;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;6;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;8;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;1;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;19;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;0;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;0,1;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;0,99;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;54;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen) | Messläufe und Abstimmläufe stehen in der Voraussetzung der Tabellen 1 bis 3;andere Stelle der Vorlage
+R5;voraussetzung;20;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen) | Messläufe und Abstimmläufe stehen in der Voraussetzung der Tabellen 1 bis 3;andere Stelle der Vorlage
+R5;voraussetzung;1,25;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;3;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R5;voraussetzung;0,80;R5: Absatz und Tabellen 1 bis 3 dieses Stücks (aus einer eigenen früheren Messung der Reihe übernommen);Regelvorlage
+R6;regel;1;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;regel;65536;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers) | Stück 6 der Reihe: Reglerbereich M 1 bis 65536;Messdatei der Reihe
+R6;band;0;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;16;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;0,5;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;32;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;64;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;0,8;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;128;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;256;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;0,95;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;1024;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;0,98;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;4096;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;1;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;16384;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;8000;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;8071;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;3941;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;22108;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;3000;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;2,5;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;band;6,7;"R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers) | Stück 6 der Reihe: Kosten des Kritikers ×2,5 [1,6; 6,7], Streuung über Instanzen bis ×6,7";Messdatei der Reihe
+R6;voraussetzung;6;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;voraussetzung;8;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;voraussetzung;0,95;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;voraussetzung;36;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;voraussetzung;0;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;voraussetzung;300;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;voraussetzung;3000;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R6;mass;6;R6: Stück 6 der Reihe (bestes λ, Kosten des Kritikers);Regelvorlage
+R7;regel;1;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;0,2;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;1;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;0,8;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;1,2;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;1,4;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;1,7;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;10;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;20;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;40;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;2;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;60;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;0;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;1,134;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;0,300;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;0,732;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;0,5;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;0,399;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;band;8000;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;voraussetzung;2;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;voraussetzung;4;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;mass;4;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage
+R7;mass;6;R7: Messung des Gangs in diesem Stück, Stück 4 und 6 der Reihe;Regelvorlage

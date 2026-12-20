@@ -1,0 +1,367 @@
+{
+ "weg": 10,
+ "rutschen": 0.0,
+ "vstar": 8.953382542587164,
+ "laeufe": 100,
+ "raster": 1,
+ "cap": 60000,
+ "seed": 7202,
+ "lambdas": [
+  0.0,
+  0.5,
+  0.8,
+  0.9,
+  0.95,
+  1.0
+ ],
+ "einstellungen": [
+  [
+   0.2,
+   0.2
+  ],
+  [
+   0.2,
+   0.05
+  ],
+  [
+   0.2,
+   0.05
+  ],
+  [
+   0.2,
+   0.05
+  ],
+  [
+   0.2,
+   0.05
+  ],
+  [
+   0.2,
+   0.05
+  ]
+ ],
+ "sekunden": {
+  "fein": 2.4,
+  "standard": 1.0
+ },
+ "fein": {
+  "zerlegung": [
+   {
+    "lam": 0.0,
+    "schritte": 849.27,
+    "erster": 141.47,
+    "danach_mittel": 707.8,
+    "danach_median": 660.0,
+    "danach_max": 1259.0,
+    "anteil_danach_null": 0.0,
+    "zensiert": 0.0,
+    "verh": 1.0,
+    "verh_se": 1.0,
+    "z": 0.0,
+    "verh_mittel": 1.0
+   },
+   {
+    "lam": 0.5,
+    "schritte": 133.05,
+    "erster": 133.05,
+    "danach_mittel": 0.0,
+    "danach_median": 0.0,
+    "danach_max": 0.0,
+    "anteil_danach_null": 1.0,
+    "zensiert": 0.0,
+    "verh": 0.11999366798015661,
+    "verh_se": 1.0796136521204494,
+    "z": -27.679195991924832,
+    "verh_mittel": 0.1566639584584408
+   },
+   {
+    "lam": 0.8,
+    "schritte": 133.05,
+    "erster": 133.05,
+    "danach_mittel": 0.0,
+    "danach_median": 0.0,
+    "danach_max": 0.0,
+    "anteil_danach_null": 1.0,
+    "zensiert": 0.0,
+    "verh": 0.11999366798015661,
+    "verh_se": 1.0796136521204494,
+    "z": -27.679195991924832,
+    "verh_mittel": 0.1566639584584408
+   },
+   {
+    "lam": 0.9,
+    "schritte": 133.05,
+    "erster": 133.05,
+    "danach_mittel": 0.0,
+    "danach_median": 0.0,
+    "danach_max": 0.0,
+    "anteil_danach_null": 1.0,
+    "zensiert": 0.0,
+    "verh": 0.11999366798015661,
+    "verh_se": 1.0796136521204494,
+    "z": -27.679195991924832,
+    "verh_mittel": 0.1566639584584408
+   },
+   {
+    "lam": 0.95,
+    "schritte": 133.05,
+    "erster": 133.05,
+    "danach_mittel": 0.0,
+    "danach_median": 0.0,
+    "danach_max": 0.0,
+    "anteil_danach_null": 1.0,
+    "zensiert": 0.0,
+    "verh": 0.11999366798015661,
+    "verh_se": 1.0796136521204494,
+    "z": -27.679195991924832,
+    "verh_mittel": 0.1566639584584408
+   },
+   {
+    "lam": 1.0,
+    "schritte": 133.05,
+    "erster": 133.05,
+    "danach_mittel": 0.0,
+    "danach_median": 0.0,
+    "danach_max": 0.0,
+    "anteil_danach_null": 1.0,
+    "zensiert": 0.0,
+    "verh": 0.11999366798015661,
+    "verh_se": 1.0796136521204494,
+    "z": -27.679195991924832,
+    "verh_mittel": 0.1566639584584408
+   }
+  ],
+  "schritte_mittel": [
+   849.27,
+   133.05,
+   133.05,
+   133.05,
+   133.05,
+   133.05
+  ],
+  "steps_erste3": [
+   [
+    808,
+    898,
+    1079
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ]
+  ],
+  "erster_erste3": [
+   [
+    36,
+    109,
+    152
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ]
+  ]
+ },
+ "standard": {
+  "zerlegung": [
+   {
+    "lam": 0.0,
+    "schritte": 897.25,
+    "erster": 141.47,
+    "danach_mittel": 755.78,
+    "danach_median": 721.5,
+    "danach_max": 1347.0,
+    "anteil_danach_null": 0.0,
+    "zensiert": 0.0,
+    "verh": 1.0,
+    "verh_se": 1.0,
+    "z": 0.0,
+    "verh_mittel": 1.0
+   },
+   {
+    "lam": 0.5,
+    "schritte": 145.0,
+    "erster": 133.05,
+    "danach_mittel": 11.95,
+    "danach_median": 11.0,
+    "danach_max": 69.0,
+    "anteil_danach_null": 0.07,
+    "zensiert": 0.0,
+    "verh": 0.12898548475002922,
+    "verh_se": 1.0732514886921003,
+    "z": -28.971195958176644,
+    "verh_mittel": 0.1616049038729451
+   },
+   {
+    "lam": 0.8,
+    "schritte": 145.0,
+    "erster": 133.05,
+    "danach_mittel": 11.95,
+    "danach_median": 11.0,
+    "danach_max": 69.0,
+    "anteil_danach_null": 0.07,
+    "zensiert": 0.0,
+    "verh": 0.12898548475002922,
+    "verh_se": 1.0732514886921003,
+    "z": -28.971195958176644,
+    "verh_mittel": 0.1616049038729451
+   },
+   {
+    "lam": 0.9,
+    "schritte": 145.0,
+    "erster": 133.05,
+    "danach_mittel": 11.95,
+    "danach_median": 11.0,
+    "danach_max": 69.0,
+    "anteil_danach_null": 0.07,
+    "zensiert": 0.0,
+    "verh": 0.12898548475002922,
+    "verh_se": 1.0732514886921003,
+    "z": -28.971195958176644,
+    "verh_mittel": 0.1616049038729451
+   },
+   {
+    "lam": 0.95,
+    "schritte": 145.25,
+    "erster": 133.05,
+    "danach_mittel": 12.2,
+    "danach_median": 11.0,
+    "danach_max": 69.0,
+    "anteil_danach_null": 0.07,
+    "zensiert": 0.0,
+    "verh": 0.12915783590994206,
+    "verh_se": 1.0732901536464523,
+    "z": -28.937560296810464,
+    "verh_mittel": 0.16188353301755365
+   },
+   {
+    "lam": 1.0,
+    "schritte": 145.5,
+    "erster": 133.05,
+    "danach_mittel": 12.45,
+    "danach_median": 11.0,
+    "danach_max": 69.0,
+    "anteil_danach_null": 0.07,
+    "zensiert": 0.0,
+    "verh": 0.1293935332853661,
+    "verh_se": 1.073335662112495,
+    "z": -28.894461319499676,
+    "verh_mittel": 0.16216216216216217
+   }
+  ],
+  "schritte_mittel": [
+   897.25,
+   145.0,
+   145.0,
+   145.0,
+   145.25,
+   145.5
+  ],
+  "steps_erste3": [
+   [
+    900,
+    900,
+    1100
+   ],
+   [
+    150,
+    125,
+    600
+   ],
+   [
+    150,
+    125,
+    600
+   ],
+   [
+    150,
+    125,
+    600
+   ],
+   [
+    150,
+    125,
+    600
+   ],
+   [
+    150,
+    125,
+    600
+   ]
+  ],
+  "erster_erste3": [
+   [
+    36,
+    109,
+    152
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ],
+   [
+    131,
+    109,
+    570
+   ]
+  ]
+ }
+}

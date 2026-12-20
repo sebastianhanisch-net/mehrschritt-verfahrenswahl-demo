@@ -1,0 +1,77 @@
+tabelle;zeile;spalte;zaehler;nenner;wert;urteil;urteil_laeufe;quelle
+T1;schadet nach 500 Übergängen;ois;9;24;;;;A2:7
+T1;schadet nach 500 Übergängen;pdcv;4;24;;;;A2:8
+T1;schadet nach 500 Übergängen;tree;0;24;;;;A2:9
+T1;schadet nach 8000 Übergängen;ois;11;24;;;;A2:7
+T1;schadet nach 8000 Übergängen;pdcv;9;24;;;;A2:8
+T1;schadet nach 8000 Übergängen;tree;0;24;;;;A2:9
+T1;hilft n > 1 nach 500 (alle 14 Welten);ois;0;24;;;;A2:7
+T1;hilft n > 1 nach 500 (alle 14 Welten);pdcv;0;24;;;;A2:8
+T1;hilft n > 1 nach 500 (alle 14 Welten);tree;12;24;;;;A2:9
+T1;hilft n > 1 nach 500 (alle 14 Welten, Läufe-z);tree;23;24;;;;A2:5
+T1;hilft n > 1 nach 500, nur p = 0 (7 Welten);ois;0;24;;;;A3:66
+T1;hilft n > 1 nach 500, nur p = 0 (7 Welten);pdcv;;;;;;nicht ausgewertet in A2
+T1;hilft n > 1 nach 500, nur p = 0 (7 Welten);tree;0;24;;;;A3:65
+T1;hilft n > 1 nach 500, nur p = 0,1 (7 Welten);ois;5;24;;;;A2:18
+T1;hilft n > 1 nach 500, nur p = 0,1 (7 Welten);pdcv;4;24;;;;A2:19
+T1;hilft n > 1 nach 500, nur p = 0,1 (7 Welten);tree;22;24;;;;A2:20
+T1;hilft n > 1 nach 500, nur p = 0,1 (7 Welten, Läufe-z);tree;24;24;;;;A2:16
+T1;hilft n > 1 nach 8000, nur p = 0,1 (7 Welten);ois;1;24;;;;A2:18
+T1;hilft n > 1 nach 8000, nur p = 0,1 (7 Welten);pdcv;2;24;;;;A2:19
+T1;hilft n > 1 nach 8000, nur p = 0,1 (7 Welten);tree;10;24;;;;A2:20
+T1;weiche Zielpolitik (12 Fälle), schadet nach 8000;ois;3;12;;;;A2:66
+T1;weiche Zielpolitik (12 Fälle), schadet nach 8000;pdcv;4;12;;;;A2:67
+T1;weiche Zielpolitik (12 Fälle), schadet nach 8000;tree;0;12;;;;A2:68
+T1;weiche Zielpolitik (12 Fälle), schadet nach 8000;retrace;0;12;;;;A2:69
+T1;weiche Zielpolitik (12 Fälle), schadet nach 8000 (Läufe-z);retrace;2;12;;;;A2:64
+T1;Läufe mit n = 1 unter dem Boden 1e-4, p = 0, nach 8000 Übergängen;alle;162;162;;;;A2:33
+T1;Läufe mit n = 1 unter dem Boden 1e-4, p = 0, nach 500 Übergängen;alle;111;162;;;;A2:31
+T1;Läufe mit n = 1 unter dem Boden 1e-4, p = 0,1, nach 500 Übergängen;alle;0;162;;;;A2:31
+T2;tief (ESS-Anteil höchstens 0,41);nach 500;9;14;;;;A2:43
+T2;tief (ESS-Anteil höchstens 0,41);nach 8000;11;14;;;;A2:44
+T2;tief (ESS-Anteil höchstens 0,41);nach 8000 (Läufe-z);12;14;;;;A2:42
+T2;tief (ESS-Anteil höchstens 0,41);nach 8000, nur p = 0,1;13;14;;;;A2:48
+T2;hoch (ESS-Anteil mindestens 0,50);nach 500;0;10;;;;A2:43
+T2;hoch (ESS-Anteil mindestens 0,50);nach 8000;0;10;;;;A2:44
+T2;hoch (ESS-Anteil mindestens 0,50);nach 8000, nur p = 0,1;0;10;;;;A2:48
+T2E;ESS 0,116 (ε_b 0,3, n 16), nach 8000;Verhältnis;;;25.34;gleich;schadet;A3:38
+T2E;ESS 0,116 (ε_b 0,3, n 16), nach 8000;z;;;2.3;;;A3:38
+T2E;ESS 0,116 (ε_b 0,3, n 16), nach 8000;z Läufe;;;6.2;;;A3:38
+T2E;ESS 0,116 (ε_b 0,3, n 16), nach 8000, nur p = 0,1;Verhältnis;;;21.81;schadet;schadet;A3:38
+T2E;ESS 0,116 (ε_b 0,3, n 16), nach 8000, nur p = 0,1;z;;;3.2;;;A3:38
+T2E;ESS 0,271 (ε_b 0,2, n 16), nach 8000;Verhältnis;;;1.21;gleich;gleich;A3:41
+T2E;ESS 0,271 (ε_b 0,2, n 16), nach 8000;z;;;2.4;;;A3:41
+T2E;ESS 0,271 (ε_b 0,2, n 16), nach 8000;z Läufe;;;2.8;;;A3:41
+T2E;ESS 0,409 (ε_b 0,2, n 8), nach 8000;Verhältnis;;;1.06;gleich;gleich;A3:44
+T2E;ESS 0,409 (ε_b 0,2, n 8), nach 8000;z;;;1.8;;;A3:44
+T2E;ESS 0,409 (ε_b 0,2, n 8), nach 8000;z Läufe;;;1.2;;;A3:44
+T3;0,1;ois nach 500;;;0.59;hilft;hilft;A2:101
+T3;0,1;tree nach 500;;;0.40;hilft;hilft;A2:101
+T3;0,1;ois nach 8000;;;1.20;gleich;gleich;A2:105
+T3;0,1;tree nach 8000;;;0.83;gleich;gleich;A2:105
+T3;0,2;ois nach 500;;;4.37;gleich;schadet;A2:107
+T3;0,2;tree nach 500;;;0.35;hilft;hilft;A2:107
+T3;0,2;ois nach 8000;;;1.45;schadet;schadet;A2:111
+T3;0,2;tree nach 8000;;;0.71;hilft;hilft;A2:111
+T3;0,3;ois nach 500;;;10.72;schadet;schadet;A2:113
+T3;0,3;tree nach 500;;;0.32;hilft;hilft;A2:113
+T3;0,3;ois nach 8000;;;21.81;schadet;schadet;A2:117
+T3;0,3;tree nach 8000;;;0.86;gleich;gleich;A2:117
+T3;0,45;ois nach 500;;;6.29;schadet;schadet;A2:119
+T3;0,45;tree nach 500;;;0.13;hilft;hilft;A2:119
+T3;0,45;ois nach 8000;;;85.28;schadet;schadet;A2:123
+T3;0,45;tree nach 8000;;;0.81;gleich;gleich;A2:123
+T3;0,6;ois nach 500;;;3.96;schadet;schadet;A2:125
+T3;0,6;tree nach 500;;;0.09;hilft;hilft;A2:125
+T3;0,6;ois nach 8000;;;133.58;schadet;schadet;A2:129
+T3;0,6;tree nach 8000;;;0.72;hilft;hilft;A2:129
+T3;0,8;ois nach 500;;;1.53;gleich;schadet;A2:131
+T3;0,8;tree nach 500;;;0.24;hilft;hilft;A2:131
+T3;0,8;ois nach 8000;;;164.77;schadet;schadet;A2:135
+T3;0,8;tree nach 8000;;;0.97;gleich;gleich;A2:135
+T4;gierig, nach 500;Tree: größtes Verhältnis;;;0.80;;;A3:59
+T4;gierig, nach 2000;Tree: größtes Verhältnis;;;0.97;;;A3:60
+T4;gierig, nach 8000;Tree: größtes Verhältnis;;;0.99;;;A3:61
+T4;weich, nach 500;Tree: größtes Verhältnis;;;0.85;;;A3:62
+T4;weich, nach 2000;Tree: größtes Verhältnis;;;0.81;;;A3:63
+T4;weich, nach 8000;Tree: größtes Verhältnis;;;0.99;;;A3:64
